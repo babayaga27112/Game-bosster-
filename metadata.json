@@ -1,0 +1,8 @@
+{
+  "name": "Remix LiteBoost Game Optimizer",
+  "description": "Boost performance and reduce lag on low-end smartphones for a smoother gaming experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
